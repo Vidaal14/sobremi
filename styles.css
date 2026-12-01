@@ -16,7 +16,7 @@ body{
 }
 .menu{
     display: flex;
-    gap: auto;
+    gap: 10px;
     list-style: none;
 }
 .hacia-arriba{
