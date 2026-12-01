@@ -15,7 +15,7 @@ body{
     
 }
 .hacia-arriba{
-position:relative
+position: absolute;
 }
 .flechita{
     border-radius: 50%;
