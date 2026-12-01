@@ -6,6 +6,7 @@ body{
 }
 .mi-cara{
 justify-content: center;
+align-items: center;
 }
 .vidi{
     border-radius: 50%;
