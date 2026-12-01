@@ -1,0 +1,16 @@
+body{
+    font-family: 'IBM Plex Sans', sans-serif;
+    width: 100vw;
+    height: 100vh;
+    padding: 20px;
+}
+.vidi{
+    border-radius: 50%;
+    
+}
+.hacia-arriba{
+    
+}
+.flechita{
+    border-radius: 50%;
+}
