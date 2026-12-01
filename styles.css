@@ -15,7 +15,7 @@ body{
     
 }
 .menu{
-    display: ;
+    display: flex;
 }
 .hacia-arriba{
 position: absolute;
