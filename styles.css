@@ -10,7 +10,7 @@ body{
 }
 .vidi{
     border-radius: 50%;
-    o
+    overflow:auto;
     
 }
 .hacia-arriba{
